@@ -1,3 +1,5 @@
+"""Script to load a toy dataset from a CSV file using pandas."""
+
 import pandas as pd
 
 
