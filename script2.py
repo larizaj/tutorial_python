@@ -22,3 +22,5 @@ def load_toy_dataset(file_path):
 if __name__ == "__main__":
     filepath = "toy_dataset.csv"  # Replace with your CSV file path
     dataset = load_toy_dataset(filepath)
+    if dataset is not None:
+        print(dataset.head())
